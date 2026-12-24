@@ -89,7 +89,7 @@
     "rimraf": "6.1.6",
     "rollup": "4.71.1",
     "rollup-plugin-auto-external": "2.0.0",
-    "testdouble": "4.0.0",
+    "testdouble": "4.1.0",
     "vitest": "3.2.7",
     "vitest-when": "1.0.0"
   }
